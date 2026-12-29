@@ -1,0 +1,24 @@
+{
+  "name": "venue-match",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Matches event briefs to Boston venues and estimates all-in cost.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  }
+}

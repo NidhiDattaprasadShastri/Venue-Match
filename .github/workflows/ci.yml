@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fail on high or critical dependency vulnerabilities
+        run: npm audit --audit-level=high
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t venue-match:${{ github.sha }} .
+      - name: Smoke test the container
+        run: |
+          docker run -d --name vm -p 3000:3000 -e APP_VERSION=${{ github.sha }} venue-match:${{ github.sha }}
+          for i in $(seq 1 20); do
+            curl -fsS http://localhost:3000/healthz && break
+            sleep 1
+          done
+          curl -fsS http://localhost:3000/healthz | grep -q '"status": "ok"'
+          curl -fsS -X POST http://localhost:3000/api/match \
+            -H 'content-type: application/json' \
+            -d '{"briefId":"b1"}' | grep -q '"results"'
+      - name: Container logs
+        if: always()
+        run: docker logs vm || true

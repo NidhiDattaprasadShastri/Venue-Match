@@ -1,0 +1,765 @@
+{
+  "currency": "USD",
+  "note": "Fictional venues for a take-home exercise. Service charge applies to the minimum; tax applies to minimum plus service charge.",
+  "venues": [
+    {
+      "id": "v01",
+      "name": "The Copper Room",
+      "neighborhood": "Back Bay",
+      "spaces": [
+        {
+          "name": "Garden Room",
+          "seatedCapacity": 20,
+          "standingCapacity": 36
+        },
+        {
+          "name": "Private Dining Room 2",
+          "seatedCapacity": 12,
+          "standingCapacity": 21
+        }
+      ],
+      "minimums": {
+        "weekday": 1000,
+        "friday": 1500,
+        "saturday": 2000
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "outdoor",
+        "parking",
+        "private-room",
+        "semi-private"
+      ],
+      "cuisine": "Bar food"
+    },
+    {
+      "id": "v02",
+      "name": "Harbor Lane Kitchen",
+      "neighborhood": "Seaport",
+      "spaces": [
+        {
+          "name": "Private Dining Room",
+          "seatedCapacity": 24,
+          "standingCapacity": 43
+        }
+      ],
+      "minimums": {
+        "weekday": 3000,
+        "friday": 3750,
+        "saturday": 6000
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "parking",
+        "private-room"
+      ],
+      "cuisine": "Bar food"
+    },
+    {
+      "id": "v03",
+      "name": "Mercer & Vine",
+      "neighborhood": "South End",
+      "spaces": [
+        {
+          "name": "The Nook",
+          "seatedCapacity": 24,
+          "standingCapacity": 43
+        }
+      ],
+      "minimums": {
+        "weekday": 1200,
+        "friday": 1800,
+        "saturday": 2100
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "av",
+        "private-room",
+        "rooftop",
+        "semi-private"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v04",
+      "name": "Fort Point Social",
+      "neighborhood": "Fort Point",
+      "spaces": [
+        {
+          "name": "The Study",
+          "seatedCapacity": 16,
+          "standingCapacity": 28
+        },
+        {
+          "name": "Chef's Table 2",
+          "seatedCapacity": 16,
+          "standingCapacity": 19
+        }
+      ],
+      "minimums": {
+        "weekday": 6000,
+        "friday": 7500,
+        "saturday": 10500
+      },
+      "serviceChargePct": 22,
+      "taxPct": 7,
+      "tags": [
+        "accessible",
+        "late-night",
+        "parking"
+      ],
+      "cuisine": "Steakhouse"
+    },
+    {
+      "id": "v05",
+      "name": "Beacon Hill Tavern",
+      "neighborhood": "Beacon Hill",
+      "spaces": [
+        {
+          "name": "Terrace",
+          "seatedCapacity": 20,
+          "standingCapacity": 24
+        }
+      ],
+      "minimums": {
+        "weekday": 6000,
+        "friday": 9000,
+        "saturday": 12000
+      },
+      "serviceChargePct": 22,
+      "taxPct": 7,
+      "tags": [
+        "av",
+        "late-night",
+        "semi-private"
+      ],
+      "cuisine": "Italian"
+    },
+    {
+      "id": "v06",
+      "name": "North End Trattoria Rossa",
+      "neighborhood": "North End",
+      "spaces": [
+        {
+          "name": "Mezzanine",
+          "seatedCapacity": 50,
+          "standingCapacity": 75
+        },
+        {
+          "name": "Bar Lounge 2",
+          "seatedCapacity": 20,
+          "standingCapacity": 30
+        },
+        {
+          "name": "Private Dining Room 3",
+          "seatedCapacity": 12,
+          "standingCapacity": 21
+        }
+      ],
+      "minimums": {
+        "weekday": 6000,
+        "friday": 9000,
+        "saturday": 10500
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "full-buyout",
+        "late-night",
+        "parking",
+        "semi-private"
+      ],
+      "cuisine": "Italian"
+    },
+    {
+      "id": "v07",
+      "name": "Fenway Tap House",
+      "neighborhood": "Fenway",
+      "spaces": [
+        {
+          "name": "Private Dining Room",
+          "seatedCapacity": 60,
+          "standingCapacity": 72
+        },
+        {
+          "name": "Chef's Table 2",
+          "seatedCapacity": 30,
+          "standingCapacity": 54
+        }
+      ],
+      "minimums": {
+        "weekday": 4000,
+        "friday": 6000,
+        "saturday": 8000
+      },
+      "serviceChargePct": 22,
+      "taxPct": 7,
+      "tags": [
+        "accessible",
+        "late-night",
+        "private-room",
+        "rooftop"
+      ],
+      "cuisine": "Seafood"
+    },
+    {
+      "id": "v08",
+      "name": "The Loft on Summer",
+      "neighborhood": "Downtown",
+      "spaces": [
+        {
+          "name": "Bar Lounge",
+          "seatedCapacity": 16,
+          "standingCapacity": 19
+        },
+        {
+          "name": "Main Hall 2",
+          "seatedCapacity": 24,
+          "standingCapacity": 28
+        },
+        {
+          "name": "Garden Room 3",
+          "seatedCapacity": 24,
+          "standingCapacity": 36
+        }
+      ],
+      "minimums": {
+        "weekday": 4000,
+        "friday": 5000,
+        "saturday": 6000
+      },
+      "serviceChargePct": 22,
+      "taxPct": 7,
+      "tags": [
+        "av",
+        "family-friendly",
+        "rooftop"
+      ],
+      "cuisine": "Bar food"
+    },
+    {
+      "id": "v09",
+      "name": "Charles River Boathouse Bar",
+      "neighborhood": "Cambridge",
+      "spaces": [
+        {
+          "name": "Garden Room",
+          "seatedCapacity": 30,
+          "standingCapacity": 45
+        },
+        {
+          "name": "Garden Room 2",
+          "seatedCapacity": 120,
+          "standingCapacity": 144
+        },
+        {
+          "name": "Private Dining Room 3",
+          "seatedCapacity": 20,
+          "standingCapacity": 24
+        }
+      ],
+      "minimums": {
+        "weekday": 1200,
+        "friday": 1500,
+        "saturday": 2400
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "late-night",
+        "rooftop"
+      ],
+      "cuisine": "Steakhouse"
+    },
+    {
+      "id": "v10",
+      "name": "Kendall Kitchen",
+      "neighborhood": "Kendall Square",
+      "spaces": [
+        {
+          "name": "Mezzanine",
+          "seatedCapacity": 12,
+          "standingCapacity": 18
+        },
+        {
+          "name": "The Cellar 2",
+          "seatedCapacity": 80,
+          "standingCapacity": 144
+        }
+      ],
+      "minimums": {
+        "weekday": 6000,
+        "friday": 9000,
+        "saturday": 9000
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "full-buyout",
+        "parking"
+      ],
+      "cuisine": "Bar food"
+    },
+    {
+      "id": "v11",
+      "name": "Somerville Brewing Hall",
+      "neighborhood": "Somerville",
+      "spaces": [
+        {
+          "name": "Bar Lounge",
+          "seatedCapacity": 16,
+          "standingCapacity": 28
+        },
+        {
+          "name": "The Nook 2",
+          "seatedCapacity": 50,
+          "standingCapacity": 60
+        }
+      ],
+      "minimums": {
+        "weekday": 1000,
+        "friday": 1250,
+        "saturday": 1750
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "accessible",
+        "private-room"
+      ],
+      "cuisine": "Italian"
+    },
+    {
+      "id": "v12",
+      "name": "Jamaica Plain Supper Club",
+      "neighborhood": "Jamaica Plain",
+      "spaces": [
+        {
+          "name": "Mezzanine",
+          "seatedCapacity": 100,
+          "standingCapacity": 180
+        }
+      ],
+      "minimums": {
+        "weekday": 1000,
+        "friday": 1500,
+        "saturday": 2000
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "full-buyout",
+        "outdoor"
+      ],
+      "cuisine": "Seafood"
+    },
+    {
+      "id": "v13",
+      "name": "The Greenhouse at Newbury",
+      "neighborhood": "Back Bay",
+      "spaces": [
+        {
+          "name": "The Cellar",
+          "seatedCapacity": 30,
+          "standingCapacity": 54
+        },
+        {
+          "name": "Bar Lounge 2",
+          "seatedCapacity": 40,
+          "standingCapacity": 48
+        },
+        {
+          "name": "Bar Lounge 3",
+          "seatedCapacity": 16,
+          "standingCapacity": 24
+        }
+      ],
+      "minimums": {
+        "weekday": 4000,
+        "friday": 6000,
+        "saturday": 7000
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "accessible",
+        "semi-private"
+      ],
+      "cuisine": "Steakhouse"
+    },
+    {
+      "id": "v14",
+      "name": "Dorchester Smokehouse",
+      "neighborhood": "Dorchester",
+      "spaces": [
+        {
+          "name": "The Study",
+          "seatedCapacity": 20,
+          "standingCapacity": 24
+        },
+        {
+          "name": "The Study 2",
+          "seatedCapacity": 24,
+          "standingCapacity": 36
+        }
+      ],
+      "minimums": {
+        "weekday": 1200,
+        "friday": 1500,
+        "saturday": 2400
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "accessible",
+        "av",
+        "parking",
+        "semi-private"
+      ],
+      "cuisine": "Asian fusion"
+    },
+    {
+      "id": "v15",
+      "name": "Brookline Bistro Blanc",
+      "neighborhood": "Brookline",
+      "spaces": [
+        {
+          "name": "The Study",
+          "seatedCapacity": 80,
+          "standingCapacity": 144
+        }
+      ],
+      "minimums": {
+        "weekday": 2500,
+        "friday": 3125,
+        "saturday": 5000
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "full-buyout",
+        "outdoor"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v16",
+      "name": "Seaport Sky Lounge",
+      "neighborhood": "Seaport",
+      "spaces": [
+        {
+          "name": "The Cellar",
+          "seatedCapacity": 60,
+          "standingCapacity": 108
+        },
+        {
+          "name": "The Nook 2",
+          "seatedCapacity": 12,
+          "standingCapacity": 18
+        },
+        {
+          "name": "Main Hall 3",
+          "seatedCapacity": 60,
+          "standingCapacity": 72
+        }
+      ],
+      "minimums": {
+        "weekday": 6000,
+        "friday": 9000,
+        "saturday": 10500
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "outdoor",
+        "parking",
+        "semi-private"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v17",
+      "name": "Allston Arcade Bar",
+      "neighborhood": "Allston",
+      "spaces": [
+        {
+          "name": "The Cellar",
+          "seatedCapacity": 24,
+          "standingCapacity": 28
+        },
+        {
+          "name": "Chef's Table 2",
+          "seatedCapacity": 60,
+          "standingCapacity": 108
+        }
+      ],
+      "minimums": {
+        "weekday": 800,
+        "friday": 1200,
+        "saturday": 1600
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "full-buyout",
+        "late-night",
+        "parking",
+        "semi-private"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v18",
+      "name": "The Gallery on Tremont",
+      "neighborhood": "Theater District",
+      "spaces": [
+        {
+          "name": "Garden Room",
+          "seatedCapacity": 20,
+          "standingCapacity": 36
+        },
+        {
+          "name": "Private Dining Room 2",
+          "seatedCapacity": 40,
+          "standingCapacity": 72
+        }
+      ],
+      "minimums": {
+        "weekday": 3000,
+        "friday": 4500,
+        "saturday": 5250
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "parking",
+        "private-room",
+        "rooftop"
+      ],
+      "cuisine": "Seafood"
+    },
+    {
+      "id": "v19",
+      "name": "Chinatown Golden Hall",
+      "neighborhood": "Chinatown",
+      "spaces": [
+        {
+          "name": "Mezzanine",
+          "seatedCapacity": 60,
+          "standingCapacity": 108
+        },
+        {
+          "name": "Bar Lounge 2",
+          "seatedCapacity": 100,
+          "standingCapacity": 180
+        },
+        {
+          "name": "Mezzanine 3",
+          "seatedCapacity": 40,
+          "standingCapacity": 72
+        }
+      ],
+      "minimums": {
+        "weekday": 5000,
+        "friday": 6250,
+        "saturday": 7500
+      },
+      "serviceChargePct": 18,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "outdoor",
+        "rooftop",
+        "semi-private"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v20",
+      "name": "Southie Oyster House",
+      "neighborhood": "South Boston",
+      "spaces": [
+        {
+          "name": "Main Hall",
+          "seatedCapacity": 12,
+          "standingCapacity": 14
+        }
+      ],
+      "minimums": {
+        "weekday": 2000,
+        "friday": 2500,
+        "saturday": 4000
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "full-buyout",
+        "rooftop"
+      ],
+      "cuisine": "American"
+    },
+    {
+      "id": "v21",
+      "name": "Harvard Square Wine Cellar",
+      "neighborhood": "Cambridge",
+      "spaces": [
+        {
+          "name": "Bar Lounge",
+          "seatedCapacity": 40,
+          "standingCapacity": 72
+        },
+        {
+          "name": "The Study 2",
+          "seatedCapacity": 100,
+          "standingCapacity": 150
+        },
+        {
+          "name": "Mezzanine 3",
+          "seatedCapacity": 80,
+          "standingCapacity": 144
+        }
+      ],
+      "minimums": {
+        "weekday": 1200,
+        "friday": 1500,
+        "saturday": 2100
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "private-room",
+        "rooftop",
+        "semi-private"
+      ],
+      "cuisine": "Mediterranean"
+    },
+    {
+      "id": "v22",
+      "name": "East Boston Waterfront Grill",
+      "neighborhood": "East Boston",
+      "spaces": [
+        {
+          "name": "The Study",
+          "seatedCapacity": 16,
+          "standingCapacity": 19
+        },
+        {
+          "name": "The Study 2",
+          "seatedCapacity": 40,
+          "standingCapacity": 72
+        },
+        {
+          "name": "Bar Lounge 3",
+          "seatedCapacity": 80,
+          "standingCapacity": 96
+        }
+      ],
+      "minimums": {
+        "weekday": 5000,
+        "friday": 6250,
+        "saturday": 7500
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "late-night",
+        "private-room",
+        "semi-private"
+      ],
+      "cuisine": "American"
+    },
+    {
+      "id": "v23",
+      "name": "The Study at Longwood",
+      "neighborhood": "Longwood",
+      "spaces": [
+        {
+          "name": "The Cellar",
+          "seatedCapacity": 60,
+          "standingCapacity": 108
+        }
+      ],
+      "minimums": {
+        "weekday": 5000,
+        "friday": 6250,
+        "saturday": 10000
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "family-friendly",
+        "late-night",
+        "parking"
+      ],
+      "cuisine": "Mexican"
+    },
+    {
+      "id": "v24",
+      "name": "Union Square Taqueria",
+      "neighborhood": "Somerville",
+      "spaces": [
+        {
+          "name": "Main Hall",
+          "seatedCapacity": 80,
+          "standingCapacity": 144
+        },
+        {
+          "name": "Bar Lounge 2",
+          "seatedCapacity": 24,
+          "standingCapacity": 28
+        },
+        {
+          "name": "Private Dining Room 3",
+          "seatedCapacity": 50,
+          "standingCapacity": 75
+        }
+      ],
+      "minimums": {
+        "weekday": 4000,
+        "friday": 6000,
+        "saturday": 6000
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "av",
+        "outdoor",
+        "semi-private"
+      ],
+      "cuisine": "Italian"
+    },
+    {
+      "id": "v25",
+      "name": "Financial District Steak Room",
+      "neighborhood": "Financial District",
+      "spaces": [
+        {
+          "name": "The Cellar",
+          "seatedCapacity": 120,
+          "standingCapacity": 144
+        }
+      ],
+      "minimums": {
+        "weekday": 2000,
+        "friday": 2500,
+        "saturday": 3500
+      },
+      "serviceChargePct": 20,
+      "taxPct": 7,
+      "tags": [
+        "full-buyout",
+        "late-night",
+        "parking",
+        "semi-private"
+      ],
+      "cuisine": "Mexican"
+    }
+  ]
+}

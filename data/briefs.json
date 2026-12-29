@@ -1,0 +1,61 @@
+{
+  "note": "guests may be a number or a range string. budget may be null. budget is the total the host wants to spend including service and tax.",
+  "briefs": [
+    {
+      "id": "b1",
+      "occasion": "30th birthday",
+      "guests": 40,
+      "day": "saturday",
+      "budget": 3000,
+      "mustHaves": [
+        "private-room"
+      ],
+      "style": "seated dinner"
+    },
+    {
+      "id": "b2",
+      "occasion": "team offsite happy hour",
+      "guests": 25,
+      "day": "weekday",
+      "budget": 1500,
+      "mustHaves": [
+        "av"
+      ],
+      "style": "standing reception"
+    },
+    {
+      "id": "b3",
+      "occasion": "graduation dinner",
+      "guests": "12 to 16",
+      "day": "saturday",
+      "budget": 1200,
+      "mustHaves": [
+        "accessible"
+      ],
+      "style": "seated dinner"
+    },
+    {
+      "id": "b4",
+      "occasion": "engagement party",
+      "guests": 60,
+      "day": "friday",
+      "budget": null,
+      "mustHaves": [
+        "rooftop"
+      ],
+      "style": "standing reception"
+    },
+    {
+      "id": "b5",
+      "occasion": "holiday party",
+      "guests": 100,
+      "day": "friday",
+      "budget": 8000,
+      "mustHaves": [
+        "full-buyout",
+        "parking"
+      ],
+      "style": "standing reception"
+    }
+  ]
+}
